@@ -1,0 +1,21 @@
+{
+  "input": "C:/Users/abeto/Downloads/100. MEGALOVANIA (UNDERTALE Soundtrack) - Toby Fox.mp3",
+  "out": "C:\\Users\\abeto\\Downloads\\midiツール\\100. MEGALOVANIA (UNDERTALE Soundtrack) - Toby Fox_out.mid",
+  "segment": null,
+  "bpm_initial": 125.0,
+  "bpm_final": 119.90000000000002,
+  "offset_s": -0.01500000000000002,
+  "quant_beats": 0.25,
+  "warp_iter": 2,
+  "warp_range": 0.08,
+  "drum_split": false,
+  "other_split": "none",
+  "counts": {
+    "drums": 670,
+    "bass": 730,
+    "other_total": 1164,
+    "other_tracks": {
+      "Other": 1164
+    }
+  }
+}
